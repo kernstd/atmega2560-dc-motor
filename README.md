@@ -11,5 +11,5 @@ Hardware Architecture & Verification:
 - Bench Testing: Verified continuity, ground reference, and transistor voltage drops with a DMM using ESD-safe breadboard prototyping practices
 
 Pinout & Registers:
-- PN2222 NPN Base -> Pin D13 (PB7) via 220 ohm Resistor -> (DDRB, PORTB)
+-  Pin D13 (PB7) -> 220 ohm Resistor -> PN2222 NPN Base (DDRB, PORTB)
 - Button Input (Internal Pull-Up) -> Pin D6 (PH3) -> (DDRH, PORTH, PINH) 
