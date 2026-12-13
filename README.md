@@ -1,6 +1,6 @@
 # DC Motor (ATmega2560)
 
-A button controlled DC motor circuit and embedded firmware driver built on the ATmega2560 without external Arduino libraries
+A button controlled DC motor (fan) circuit and embedded firmware driver built on the ATmega2560 without external Arduino libraries
 
 Demo Video:
 https://www.youtube.com/watch?v=zsBBK9p1lrs
