@@ -7,7 +7,7 @@ https://www.youtube.com/watch?v=zsBBK9p1lrs
 
 Hardware Architecture & Verification:
 - Low-Side NPN Switching: Uses an NPN transistor switched by an ATmega2560 GPIO pin through a base current-limiting resistor to safely protect microcontroller I/O pin from motor current load
-- Inductive Kickback Protection: Places a reverse-biased flyback diode across the DC motor terminals to safely dissipate voltage spikes when the motor turns off and resists the changing electromagnetic field
+- Inductive Kickback Protection: Places a reverse-biased flyback diode across the DC motor terminals to safely dissipate voltage spikes when the motor turns off and resists the changing magnetic field
 - Bench Testing: Verified continuity, ground reference, and transistor voltage drops with a DMM using ESD-safe breadboard prototyping practices
 
 Pinout & Registers:
